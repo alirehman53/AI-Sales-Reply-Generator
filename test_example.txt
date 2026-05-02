@@ -1,0 +1,33 @@
+PRODUCT / E-COMMERCE TEST MESSAGES
+
+
+🟢 Buying intent (HOT leads)
+“Hi, I want to buy this. How can I place an order?”
+“Is this available in large size?”
+“What’s the price of this item?”
+“Do you have cash on delivery?”
+“Can you deliver to Karachi?”
+
+
+🟡 Curious but not committed
+“Can you tell me more about this product?”
+“What’s the difference between this and the other one?”
+“Is this original or first copy?”
+“How long does delivery take?”
+
+
+“Do you have any reviews or customer feedback?”
+🔴 Objections (VERY important to test)
+“This is too expensive”
+“I saw this cheaper somewhere else”
+“I’m not sure about the quality”
+“I’ll think about it and get back to you”
+“Do you have any discount?”
+
+
+⚠️ Edge cases (important for robustness)
+“Hello”
+“???”
+“ok”
+“Send details”
+“I’m just checking for now”

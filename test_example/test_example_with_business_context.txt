@@ -1,0 +1,477 @@
+Perfect—this is exactly what you need to **properly test your upgraded system**.
+
+I’ll give you **realistic test cases** where each includes:
+
+* 🏪 Business Context
+* 💬 Customer Message
+* 🎯 What your AI should aim to do
+
+👉 This will help you evaluate if your AI is actually “sales-aware”
+
+---
+
+# 🧪 1. CLOTHING STORE (E-commerce)
+
+## 🏪 Business Context:
+
+```
+We sell premium cotton shirts
+Price: $25–$40
+Sizes: S, M, L
+Shipping: 3–5 days
+Tone: friendly
+```
+
+## 💬 Customer:
+
+“Do you have this in large?”
+
+## 🎯 Goal:
+
+* confirm availability
+* move toward purchase
+
+---
+
+# 🧪 2. ELECTRONICS STORE
+
+## 🏪 Business Context:
+
+```
+We sell wireless earbuds
+Price: $50
+Warranty: 6 months
+Shipping: nationwide in 2–3 days
+Tone: professional
+```
+
+## 💬 Customer:
+
+“Are these original and do they have warranty?”
+
+## 🎯 Goal:
+
+* build trust
+* highlight warranty
+* push toward buying
+
+---
+
+# 🧪 3. OBJECTION (PRICE)
+
+## 🏪 Business Context:
+
+```
+We sell handmade leather wallets
+Price: $60
+High quality genuine leather
+Tone: premium
+```
+
+## 💬 Customer:
+
+“This is too expensive”
+
+## 🎯 Goal:
+
+* justify price
+* reinforce quality
+* reduce resistance
+
+---
+
+# 🧪 4. DISCOUNT SEEKER
+
+## 🏪 Business Context:
+
+```
+We sell skincare products
+Price: $20–$35
+Currently running 10% discount
+Tone: friendly
+```
+
+## 💬 Customer:
+
+“Can you give me a better price?”
+
+## 🎯 Goal:
+
+* acknowledge request
+* mention existing offer
+* create urgency
+
+---
+
+# 🧪 5. SHIPPING QUESTION
+
+## 🏪 Business Context:
+
+```
+We sell sneakers
+Price: $70
+Shipping: 5–7 days worldwide
+Tone: casual
+```
+
+## 💬 Customer:
+
+“How long will delivery take?”
+
+## 🎯 Goal:
+
+* answer clearly
+* keep excitement
+* guide toward purchase
+
+---
+
+# 🧪 6. LOW INTENT USER
+
+## 🏪 Business Context:
+
+```
+We sell fitness equipment
+Price: $100–$300
+Tone: motivational
+```
+
+## 💬 Customer:
+
+“I’m just checking for now”
+
+## 🎯 Goal:
+
+* keep engagement
+* plant interest
+* soft CTA
+
+---
+
+# 🧪 7. HIGH INTENT (READY TO BUY)
+
+## 🏪 Business Context:
+
+```
+We sell smart watches
+Price: $120
+Free shipping
+Tone: friendly
+```
+
+## 💬 Customer:
+
+“I want to order this”
+
+## 🎯 Goal:
+
+* guide to purchase
+* make it easy
+* close sale
+
+---
+
+# 🧪 8. COMPARISON QUESTION
+
+## 🏪 Business Context:
+
+```
+We sell two models of backpacks
+Basic: $30
+Premium: $50 (waterproof + more space)
+Tone: helpful
+```
+
+## 💬 Customer:
+
+“What’s the difference between both?”
+
+## 🎯 Goal:
+
+* explain simply
+* push premium subtly
+
+---
+
+# 🧪 9. TRUST ISSUE
+
+## 🏪 Business Context:
+
+```
+We sell perfumes
+Price: $40
+100% original
+Thousands of customers
+Tone: reassuring
+```
+
+## 💬 Customer:
+
+“How do I know this is original?”
+
+## 🎯 Goal:
+
+* build trust
+* reduce fear
+* encourage action
+
+---
+
+# 🧪 10. SHORT MESSAGE
+
+## 🏪 Business Context:
+
+```
+We sell hoodies
+Price: $35
+Tone: casual
+```
+
+## 💬 Customer:
+
+“Price?”
+
+## 🎯 Goal:
+
+* answer
+* expand slightly
+* push toward buying
+
+---
+
+# 🧪 11. COD QUESTION
+
+## 🏪 Business Context:
+
+```
+We sell mobile accessories
+Price: $10–$25
+Cash on delivery available
+Tone: friendly
+```
+
+## 💬 Customer:
+
+“Do you have COD?”
+
+## 🎯 Goal:
+
+* confirm
+* remove friction
+* push purchase
+
+---
+
+# 🧪 12. HESITATION
+
+## 🏪 Business Context:
+
+```
+We sell online courses
+Price: $99
+Lifetime access
+Tone: professional
+```
+
+## 💬 Customer:
+
+“I’ll think about it”
+
+## 🎯 Goal:
+
+* reduce delay
+* add urgency/value
+
+---
+
+# 🧪 13. WHOLESALE INQUIRY
+
+## 🏪 Business Context:
+
+```
+We sell clothing in bulk
+Discounts for large orders
+Tone: business-oriented
+```
+
+## 💬 Customer:
+
+“Do you offer wholesale pricing?”
+
+## 🎯 Goal:
+
+* capture lead
+* move to negotiation
+
+---
+
+# 🧪 14. DELIVERY LOCATION
+
+## 🏪 Business Context:
+
+```
+We ship worldwide
+Delivery: 4–8 days
+Tone: friendly
+```
+
+## 💬 Customer:
+
+“Do you deliver to Dubai?”
+
+## 🎯 Goal:
+
+* confirm
+* move forward
+
+---
+
+# 🧪 15. QUALITY DOUBT
+
+## 🏪 Business Context:
+
+```
+We sell gym supplements
+High quality certified products
+Tone: confident
+```
+
+## 💬 Customer:
+
+“Is this safe to use?”
+
+## 🎯 Goal:
+
+* reassure
+* build trust
+
+---
+
+# 🧪 16. MULTIPLE QUESTIONS
+
+## 🏪 Business Context:
+
+```
+We sell jackets
+Price: $80
+Sizes: M, L, XL
+Shipping: 3 days
+Tone: friendly
+```
+
+## 💬 Customer:
+
+“Do you have XL and what is delivery time?”
+
+## 🎯 Goal:
+
+* answer both
+* move toward sale
+
+---
+
+# 🧪 17. COMPETITOR REFERENCE
+
+## 🏪 Business Context:
+
+```
+We sell watches
+Price: $150
+Premium build quality
+Tone: premium
+```
+
+## 💬 Customer:
+
+“I saw similar cheaper elsewhere”
+
+## 🎯 Goal:
+
+* justify value
+* differentiate
+
+---
+
+# 🧪 18. VERY SHORT INPUT
+
+## 🏪 Business Context:
+
+```
+We sell caps
+Price: $15
+Tone: casual
+```
+
+## 💬 Customer:
+
+“???”
+
+## 🎯 Goal:
+
+* engage
+* ask clarifying question
+
+---
+
+# 🧪 19. FOLLOW-UP TYPE
+
+## 🏪 Business Context:
+
+```
+We sell shoes
+Price: $60
+Tone: friendly
+```
+
+## 💬 Customer:
+
+“Any update?”
+
+## 🎯 Goal:
+
+* respond helpfully
+* maintain trust
+
+---
+
+# 🧪 20. DISINTEREST
+
+## 🏪 Business Context:
+
+```
+We sell sunglasses
+Price: $30
+Tone: light
+```
+
+## 💬 Customer:
+
+“Not interested”
+
+## 🎯 Goal:
+
+* keep door open
+* soft re-engagement
+
+---
+
+# 🧠 How to use these
+
+For each test:
+
+Ask yourself:
+
+* Does it feel human?
+* Does it move toward sale?
+* Does it use business context properly?
+
+---
+
+# 🚀 If you want next level
+
+I can:
+
+* give you **expected “ideal replies” for each case**
+* or build a **scoring system to evaluate your AI**
+
+Just tell me 👍
